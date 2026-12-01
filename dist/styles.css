@@ -4588,9 +4588,10 @@ dialog::backdrop {
   }
 }
 
+/* Backup da hero anterior: assets/executivos.png e assets/executivos-mobile.png */
 /* Banner de executivos como fundo da hero */
 .hero {
-  background: linear-gradient(90deg, #07111df5 0%, #07111de8 34%, #07111d80 58%, #07111d20 100%), linear-gradient(0deg, #07111d75, transparent 38%), url("assets/executivos.png?v=5681be875739") center right/cover no-repeat
+  background: linear-gradient(90deg, #07111df5 0%, #07111de8 34%, #07111d80 58%, #07111d20 100%), linear-gradient(0deg, #07111d75, transparent 38%), url("assets/hero.webp") center right/cover no-repeat
 }
 
 .hero-lines {
@@ -4641,7 +4642,7 @@ dialog::backdrop {
 
 @media(max-width:650px) {
   .hero {
-    background: url("assets/executivos-mobile.png") center bottom / 100% auto no-repeat, var(--navy);
+    background: url("assets/hero-mobile.webp") center bottom / 100% auto no-repeat, var(--navy);
     padding-block-end: clamp(234px, 73vw, 314px)
   }
 
