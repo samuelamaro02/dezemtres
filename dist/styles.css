@@ -4642,8 +4642,8 @@ dialog::backdrop {
 
 @media(max-width:650px) {
   .hero {
-    background: url("assets/hero-mobile.webp") center bottom / 100% auto no-repeat, var(--navy);
-    padding-block-end: clamp(234px, 73vw, 314px)
+    background: linear-gradient(180deg, var(--navy) 0%, transparent 30%) center bottom / 100% 177.7vw no-repeat, url("assets/hero-mobile.webp?v=2") center bottom / 100% auto no-repeat, var(--navy);
+    padding-block-end: 106vw
   }
 
   .hero-inner {
